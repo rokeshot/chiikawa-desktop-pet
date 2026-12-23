@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>치이카와 데스크톱 파트너 (우사기) · 무료 배포</title>
+  <style>
+    :root {
+      --bg: #fdecd6;
+      --card: #fffaf2;
+      --ink: #4a3525;
+      --muted: #7a614d;
+      --border: #4a3525;
+      --win: #91dcf5;
+      --mac-m: #ffe885;
+      --mac-intel: #ffd1b3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card);
+      border: 3px solid var(--border);
+      border-radius: 28px;
+      padding: 28px 22px 24px;
+      box-shadow: 0 10px 0 rgba(74, 53, 37, 0.14);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #fff3b0;
+      border: 2.5px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .hero {
+      width: 210px;
+      max-width: 68%;
+      height: auto;
+      display: block;
+      margin: 0 auto 18px;
+    }
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border: 2.5px solid var(--border);
+      border-radius: 16px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      box-shadow: 0 4px 0 var(--border);
+      text-align: left;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 0 var(--border);
+    }
+    .btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 var(--border);
+    }
+    .btn-win { background: var(--win); }
+    .btn-mac-m { background: var(--mac-m); }
+    .btn-mac-i { background: var(--mac-intel); }
+    .btn-title {
+      font-size: 16px;
+      display: block;
+    }
+    .btn-desc {
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0.8;
+      display: block;
+      margin-top: 2px;
+    }
+    .btn-arrow {
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .guide {
+      background: #fff5e6;
+      border: 2px dashed #c8ad94;
+      border-radius: 16px;
+      padding: 14px 16px;
+      text-align: left;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .guide strong { color: var(--ink); }
+    .guide p { margin: 0 0 8px; }
+    .guide p:last-child { margin-bottom: 0; }
+    .footer {
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #5eaec9;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">✨ 무료 배포 · v1.2.37</span>
+    <h1>치이카와 데스크톱 파트너<br>우사기</h1>
+    <p class="sub">사용 중인 PC 환경에 맞는 버튼을 눌러 바로 다운로드하세요.</p>
+    <img class="hero" src="./usagi.png" alt="우사기 데스크톱 파트너">
+
+    <div class="buttons">
+      <a class="btn btn-win" href="https://github.com/rokeshot/chiikawa-desktop-pet/releases/download/v1.2.37-usagi/Chiikawa-Desktop-Pet-1.2.37-Usagi-Windows-x64.exe">
+        <span>
+          <span class="btn-title">💻 Windows용 다운로드</span>
+          <span class="btn-desc">Windows 10 / 11 (64비트 설치 파일 .exe)</span>
+        </span>
+        <span class="btn-arrow">↓</span>
+      </a>
+
+      <a class="btn btn-mac-m" href="https://github.com/rokeshot/chiikawa-desktop-pet/releases/download/v1.2.37-usagi/Chiikawa-Desktop-Pet-1.2.37-Usagi-Mac-AppleSilicon.zip">
+        <span>
+          <span class="btn-title">🍎 Mac용 다운로드 (M칩)</span>
+          <span class="btn-desc">Apple Silicon · M1 / M2 / M3 / M4용 (.zip)</span>
+        </span>
+        <span class="btn-arrow">↓</span>
+      </a>
+
+      <a class="btn btn-mac-i" href="https://github.com/rokeshot/chiikawa-desktop-pet/releases/download/v1.2.37-usagi/Chiikawa-Desktop-Pet-1.2.37-Usagi-Mac-Intel.zip">
+        <span>
+          <span class="btn-title">🍎 Mac용 다운로드 (인텔칩)</span>
+          <span class="btn-desc">Intel Mac용 (.zip)</span>
+        </span>
+        <span class="btn-arrow">↓</span>
+      </a>
+    </div>
+
+    <div class="guide">
+      <p><strong>Windows 실행 안내</strong><br>"Windows의 PC 보호" 창이 뜨면 <strong>추가 정보 → 실행</strong>을 눌러 주세요.</p>
+      <p><strong>Mac 실행 안내</strong><br>압축 해제 후 응용 프로그램 폴더로 옮겨 실행하세요. "확인되지 않은 개발자" 창이 뜨면 <strong>시스템 설정 → 개인정보 보호 및 보안 → 그래도 열기</strong>를 눌러 주세요.</p>
+    </div>
+
+    <div class="footer">@rokeshot</div>
+  </main>
+</body>
+</html>
